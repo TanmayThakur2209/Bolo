@@ -53,8 +53,7 @@ function getOrCreateSession(sessionId: string): SessionState {
   return fresh;
 }
 
-export function createApp() {
-  const app = express();
+export function createApp(app = express()) {
   app.use(cors());
   app.use(express.json({ limit: '25mb' }));
 
