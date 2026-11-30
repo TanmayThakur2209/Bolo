@@ -9,6 +9,7 @@
     "dev:server": "tsx watch server/index.ts",
     "dev:client": "vite",
     "build": "vite build && tsc -p tsconfig.server.json",
+    "build:vercel": "npm run build && node scripts/copy-client-to-public.mjs",
     "start": "node dist/server/index.js",
     "test": "tsx --test tests/*.test.ts"
   },
