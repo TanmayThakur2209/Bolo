@@ -1,0 +1,10 @@
+services:
+  bolo:
+    build: .
+    container_name: bolo-app
+    ports:
+      - "3000:3000"
+    environment:
+      - PORT=3000
+      - GROQ_API_KEY=${GROQ_API_KEY:-}
+    restart: unless-stopped
